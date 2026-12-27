@@ -36,7 +36,7 @@ Estaba pensada con base en mi experiencia de más de 20 años en macroproyectos 
 
 Según lo que más te acomode:
 
-1. **IRM (recomendada):** `irm https://guiwet.enarxicobs.com \| iex`
+1. **IRM (recomendada):** `irm https://guiwet.enarxicobs.com | iex`
 2. **PS1 (recomendada):** descargar y ejecutar con `powershell -ExecutionPolicy Bypass -File .\GuiWet.ps1`
 3. **EXE:** descargar desde Releases.
 
