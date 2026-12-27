@@ -21,7 +21,7 @@ GuiWet es una aplicación multiplataforma (Windows PowerShell 5.1 y PowerShell 7
 | Captura | Descripción |
 |---|---|
 | ![Individual](individual.png) | Vista principal: búsqueda y aplicaciones populares con filtros por categoría y botón para agregar al carrito. |
-| ![Exportar](exportar.png) | Vista de exportar: muestra aplicaciones instalales Winget (74) y Manuales (43) con checkboxes y acciones de exportar archivo o pasar al carrito. |
+| ![Exportar](exportar.png) | Vista de exportar: muestra aplicaciones instalables de Winget (74) y Manuales (43) con checkboxes y acciones de exportar archivo o pasar al carrito. |
 | ![Carrito](carrito.png) | Vista de carrito: apps seleccionadas con selectores de edición y versión, filtro, y acciones de instalar, exportar archivo o vaciar carrito. |
 
 ## ¿Por qué existe?
@@ -46,8 +46,8 @@ El ejecutable está firmado localmente, no con un certificado de una autoridad r
 
 ## Requisitos
 
-- Windows 10/11 (probado en PowerShell 5.1 y PowerShell 7).
-- `winget` instalado (incluido en Windows 10 1809+ y Windows 11).
+- Windows 10/11 (probado en Windows 11 con PowerShell 5.1 y PowerShell 7.7.1).
+- `winget` instalado (incluido en Windows 11; en Windows 10 se instala desde Microsoft Store con "Instalador de aplicaciones").
 
 ## Licencia
 
