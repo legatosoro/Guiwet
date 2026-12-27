@@ -1,0 +1,2 @@
+# Keep GuiWet.ps1 byte-for-byte identical to the Worker and Release asset (CRLF, UTF-8 without BOM)
+GuiWet.ps1 -text
