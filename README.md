@@ -2,7 +2,7 @@
 
 **Interfaz gráfica (GUI) para winget.**
 
-![Logo](logo.svg)
+<p align="center"><img src="logo.svg" width="240" alt="Logo de GuiWet"></p>
 
 ## Descripción
 
